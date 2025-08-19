@@ -1,0 +1,205 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body{
+    background-color: #0369B4;
+}
+
+.cabecalho{
+    display: flex;
+    width: 100%;
+    height: 15vh;
+    background-color: #29abe2;
+    padding: 8px;
+    align-items: center;
+    gap: 90px;
+}
+
+.linka{
+    width: 10%;
+}
+
+.cabecalho img{
+    width: 100%;
+
+}
+
+#pesquisa{
+    border: 0;
+    border-radius: 10px;
+    width: 100%;
+    padding: 15px;
+    color: #29abe2;
+    transition: all .4s ease;
+    position: relative;
+    height: 6vh;
+}
+
+.teste
+{
+    width: 50%;
+    position: relative;
+}
+
+
+#lupa{
+    fill: #29abe2;
+    width: 25px;
+    position: absolute;
+    right: 2%;
+    top: 25%;
+}
+
+.uteis{
+    display: flex;
+}
+
+.uteis img
+{
+    width: 80px;
+    height: 80px;
+    margin-right: 50px;
+}
+
+
+
+
+
+
+.rodape{
+    background-color: #0369B4;
+    width: 100%;
+    padding: 100px;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+}
+
+ul{
+    list-style: none;
+    font-family: "Montserrat", sans-serif;
+}
+
+h1{
+    font-family: "Montserrat", sans-serif;
+}
+
+#lirodape{
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+#fonth1{
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+}
+
+.restordp{
+    background-color: #0369B4;
+    width: 100%;
+    height: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 170px;
+    color: #fff;
+}
+
+.linha{
+    background-color: #0369B4;
+    width: 80%;
+    margin: auto;
+}
+
+
+
+
+.breadcrumbs{
+    margin-bottom: 10px;
+    opacity: .6;
+    display: inline-block;
+    margin: 0;
+    font-size: 14px;
+    font-weight: 400;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 20px 20px;
+}
+
+.dividir{
+    clear: both;
+    border-bottom: 1px solid rgba(0, 0, 0, .1);
+}
+
+.criar{
+    margin-top: 0;
+    font-family: "Montserrat", Sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.cadastro{
+    text-align: center;
+    background-color: #fff;
+}
+
+.compre{
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+    opacity: 0.5;
+}
+
+.labelin{
+    float: left;
+    width: 100%;
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+
+.tmninput{
+    display: block;
+    padding: 12px;
+    width: 520%;
+    font-size: 16px;
+    border: 1px solid rgba(0, 0, 0, .3);
+    background-color: #fff;
+    transition: all .4s ease;
+    border-radius: 12px;
+    margin-bottom: 40px;
+}
+
+.centralizari{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    
+}
+
+#iniciar{
+    padding: 13px;
+    background-color: #29abe2;
+    color: #fff;
+    fill: #fff;
+    letter-spacing: 2px;
+    text-decoration: none;
+    text-align: center;
+    border: 0;
+    cursor: pointer;
+    appearance: none;
+    text-transform: uppercase;
+    width: 70%;
+    border-radius: 12px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}

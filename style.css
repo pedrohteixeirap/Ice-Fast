@@ -1,0 +1,268 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body { background-color: #0369B4;}
+
+.cabecalho{
+    display: flex;
+    width: 100%;
+    height: 15vh;
+    background-color: #29abe2;
+    padding: 8px;
+    align-items: center;
+    gap: 90px;
+}
+
+.cabecalho img{
+    width: 100%;
+
+}
+
+.linka{
+    width: 10%;
+}
+
+#pesquisa{
+    border: 0;
+    border-radius: 10px;
+    width: 100%;
+    padding: 15px;
+    color: #29abe2;
+    transition: all .4s ease;
+    position: relative;
+    height: 6vh;
+}
+
+.teste
+{
+    width: 50%;
+    position: relative;
+}
+
+
+#lupa{
+    fill: #29abe2;
+    width: 25px;
+    position: absolute;
+    right: 2%;
+    top: 25%;
+}
+
+.uteis{
+    display: flex;
+}
+
+.uteis img
+{
+    width: 80px;
+    height: 80px;
+    margin-right: 50px;
+}
+
+
+
+
+
+
+.rodape{
+    background-color: #0369B4;
+    width: 100%;
+    padding: 100px;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+}
+
+ul{
+    list-style: none;
+    font-family: "Montserrat", sans-serif;
+}
+
+h1{
+    font-family: "Montserrat", sans-serif;
+}
+
+#lirodape{
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+#fonth1{
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+}
+
+.restordp{
+    background-color: #0369B4;
+    width: 100%;
+    height: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 170px;
+    color: #fff;
+}
+
+.linha{
+    background-color: #0369B4;
+    width: 80%;
+    margin: auto;
+}
+
+
+
+
+.fundop{
+    background-color: #C9F1FF;
+    width: 100%;
+    height: 98vh;
+    padding: 50px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+.quadradop{
+    display: flex;
+    background-color: #B1F1FE;
+    height: 80%;
+    width: 150vh;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+}
+
+#geloss{
+    width: 50%;
+    height: 50vh;
+}
+
+#butaosvg{
+    width: 2.22em;
+    height: 2.22em;
+    justify-content: center;
+    border: 1px solid rgba(255, 255, 255, .8);
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, .8);
+}
+
+#svgseta{
+    width: 20%;
+    height: 100%;
+    fill: gray;
+    opacity: 10;
+}
+
+.fundogelo{
+    width: 100%;
+    height: 60vh;
+    padding: 10px;
+    justify-content: center;
+    text-align: center;
+}
+
+.geloseco{
+    background-image: url(https://www.epgigeloseco.com.br/wp-content/uploads/2019/07/fundo-gelo.jpg);
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+}
+
+#tltseco{
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff;
+    font-size: 912.5%;
+    text-shadow: none;
+    line-height: 1;
+    font-weight: normal;
+    font-style: normal;
+    text-decoration: none;
+    text-align: center;
+    letter-spacing: normal;
+    word-spacing: normal;
+    text-transform: none;
+    font-weight: 600;
+}
+
+#subtltseco{
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff;
+    font-size: 537.5%;
+    text-shadow: none;
+    line-height: 1;
+    font-weight: normal;
+    font-style: normal;
+    text-decoration: none;
+    text-align: center;
+    letter-spacing: normal;
+    word-spacing: normal;
+    text-transform: none;
+    font-weight: 600;
+}
+
+#btnseco{
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff;
+    font-size: 225%;
+    text-shadow: none;
+    line-height: 1;
+    font-weight: normal;
+    font-style: normal;
+    text-decoration: none;
+    text-align: center;
+    letter-spacing: normal;
+    word-spacing: normal;
+    text-transform: none;
+    font-weight: 600;
+    padding: 10px 20px;
+    background: #026cdd;
+    opacity: 1;
+    box-shadow: none;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #026cdd;
+    border-color: RGBA(2, 108, 221, 1);
+    transition: all .4s;
+}
+
+#btnseco:hover{
+    font-family: 'Poppins', sans-serif;
+    color: #026cdd;
+    font-size: 225%;
+    text-shadow: none;
+    line-height: 1;
+    font-weight: normal;
+    font-style: normal;
+    text-decoration: none;
+    text-align: center;
+    letter-spacing: normal;
+    word-spacing: normal;
+    text-transform: none;
+    font-weight: 600;
+    padding: 10px 20px;
+    background: #ffffff;
+    opacity: 1;
+    box-shadow: none;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #026cdd;
+    border-color: RGBA(2, 108, 221, 1);
+    border-radius: 0px;
+    transition: all .4s;
+}
+
+.auxgls{
+    display: flex;
+    justify-content: center;
+    gap: 400px;
+}

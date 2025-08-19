@@ -1,0 +1,196 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body { background-color: #0369B4;}
+
+.cabecalho{
+    display: flex;
+    width: 100%;
+    height: 15vh;
+    background-color: #29abe2;
+    padding: 8px;
+    align-items: center;
+    gap: 90px;
+}
+
+.cabecalho img{
+    width: 100%;
+
+}
+
+.linka{
+    width: 10%;
+}
+
+#pesquisa{
+    border: 0;
+    border-radius: 10px;
+    width: 100%;
+    padding: 15px;
+    color: #29abe2;
+    transition: all .4s ease;
+    position: relative;
+    height: 6vh;
+}
+
+.teste
+{
+    width: 50%;
+    position: relative;
+}
+
+
+#lupa{
+    fill: #29abe2;
+    width: 25px;
+    position: absolute;
+    right: 2%;
+    top: 25%;
+}
+
+.uteis{
+    display: flex;
+}
+
+.uteis img
+{
+    width: 80px;
+    height: 80px;
+    margin-right: 50px;
+}
+
+
+
+
+
+
+.rodape{
+    background-color: #0369B4;
+    width: 100%;
+    padding: 100px;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+}
+
+ul{
+    list-style: none;
+    font-family: "Montserrat", sans-serif;
+}
+
+h1{
+    font-family: "Montserrat", sans-serif;
+}
+
+#lirodape{
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+#fonth1{
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+}
+
+.restordp{
+    background-color: #0369B4;
+    width: 100%;
+    height: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 170px;
+    color: #fff;
+}
+
+.linha{
+    background-color: #0369B4;
+    width: 80%;
+    margin: auto;
+}
+
+
+
+
+.contato{
+    background-image: url("https://www.epgigeloseco.com.br/wp-content/themes/epgi/imagens/padrao2.jpg");
+    width: 100%;
+    height: 100vh;
+}
+
+#faleconosco{
+    font-family: "Poppins", sans-serif;
+    font-weight: 900;
+    text-transform: uppercase;
+    padding: 60px 0 29px;
+    font-size: 65px;
+    text-align: center;
+}
+
+#separador{
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+    margin-bottom: 40px;
+}
+
+.forms{
+    line-height: 20px;
+    margin-bottom: 30px;
+    width: 70%;
+    text-align: center;
+}
+
+.forms input{
+    width: 150%;
+    padding: 10px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    margin: 0 auto;
+}
+    
+
+#tltc{
+    font-size: 1.4rem;
+    margin-bottom: .5rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+#subtltc{
+    margin-top: 0;
+    margin-bottom: 1rem;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #212529;
+    text-align: left;
+}
+
+.buton{
+    padding: 10px 20px;
+    border: 1px solid #0e6ce4;
+    background: #0e6ce4;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 20px;
+    float: left;
+    color: #fff;
+    width: 13%;
+}
+
+.acertar{
+    display: grid;
+    justify-content: center;
+}
+
